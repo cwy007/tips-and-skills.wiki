@@ -1,1 +1,1 @@
-Welcome to the tips-and-skills wiki!
+这里记录了在练习中遇到的问题和学到的知识点
