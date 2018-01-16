@@ -56,9 +56,11 @@ Randomized with seed 42698
 
 ## 解决方法
 ```js shine/app/javascript/packs/customers.js
+//添加这一行
 import "babel-polyfill";
 
 ```
 ## 参考链接
 [1] https://github.com/babel/babel-brunch/issues/59
+
 [2] https://forums.pragprog.com/forums/448/topics/15736
