@@ -55,8 +55,10 @@ Randomized with seed 42698
 ```
 
 ## 解决方法
-```js shine/app/javascript/packs/customers.js
+```js 
+//shine/app/javascript/packs/customers.js
 //添加这一行
+
 import "babel-polyfill";
 
 ```
