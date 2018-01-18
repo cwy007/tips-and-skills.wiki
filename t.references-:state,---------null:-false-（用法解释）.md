@@ -1,8 +1,9 @@
 ## 添加 foreigen_key & index on foreigin_key
-
-> state_id 
-> "index_addresses_on_state_id" btree (state_id)
-> note: database is postgreql
+```
+state_id 
+"index_addresses_on_state_id" btree (state_id)
+note: database is postgreql
+```
 
 ```ruby
 class AddAddresses < ActiveRecord::Migration[5.1]
@@ -53,4 +54,5 @@ Indexes:
 
 ## 参考链接
 [1] https://stackoverflow.com/questions/16309742/t-references-in-the-migration-vs-belongs-to-in-the-model
-[2] Rails, Angular, Postgres, and Bootstrap 2nd.pdf
+
+[2] book: Rails, Angular, Postgres, and Bootstrap 2nd.pdf
