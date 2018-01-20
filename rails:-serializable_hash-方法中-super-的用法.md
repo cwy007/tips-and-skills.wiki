@@ -46,3 +46,32 @@ class CustomerDetail < ApplicationRecord
 end
 
 ```
+
+#### 结果
+
+visit: http://localhost:5000/customers/291313.json
+get the result
+
+```json
+{
+  "customer": {
+    "customer_id": 291313,
+    "first_name": "Patrick",
+    "last_name": "Abshire",
+    "email": "ocie291312@reichert.info",
+    "username": "randi_hoppe291312",
+    "joined_at": "2018-01-14T15:43:19.900Z",
+    "billing_address_id": 1020114,
+    "billing_street": "23989 Durgan Turnpike",
+    "billing_city": "Port Destineeview",
+    "billing_state": "ID",
+    "billing_zipcode": "48203",
+    "shipping_address_id": 1020115,
+    "shipping_street": "6202 Wehner Estates",
+    "shipping_city": "Alenemouth",
+    "shipping_state": "ND",
+    "shipping_zipcode": "39826",
+    "cardholder_id": 291313
+  }
+}
+```
